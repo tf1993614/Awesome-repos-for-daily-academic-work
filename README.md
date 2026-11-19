@@ -9,6 +9,7 @@
 
 - [everything-claude-code](https://github.com/affaan-m/ECC): A collection of skills, memory patterns, and development workflows for improving coding-agent performance across multiple tools.
 - [super-powers](https://github.com/obra/superpowers): An agent skills framework and software development workflow covering planning, implementation, and verification.
+- [magpie](https://github.com/yetone/magpie): A local gateway for routing models, accounts, and quotas across multiple coding agents, with failover and optional privacy masking.
 - [Skills For Real Engineers](https://github.com/mattpocock/skills/tree/main): Practical agent skills for software engineering tasks, maintained by Matt Pocock.
 - [Claude Code skills from HumanLayer](https://github.com/humanlayer/skills/tree/main): Skills for research, design, implementation, visual explanations, and pull request workflows.
 
