@@ -30,6 +30,11 @@
 - [ppt-master](https://github.com/hugohe3/ppt-master): Generates editable PowerPoint presentations from documents or topics, with native shapes, charts, tables, animations, and template support.
 - [Frontend Slides](https://github.com/zarazhangrui/frontend-slides): Uses a coding agent's frontend capabilities to create presentation slides for the web.
 - [ppt-skills](https://github.com/op7418/guizang-ppt-skill): Generates polished HTML slide decks with editorial layouts, image prompts, and a presentation runtime.
+- [image-to-editable-ppt-skill](https://github.com/ningzimu/image-to-editable-ppt-skill): Converts slide screenshots, scanned PDFs, and image-based presentations into editable PowerPoint files with native text, shapes, tables, and separate image assets.
+
+## Scientific figures
+
+- [cns-paper-figure-gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery): A searchable gallery of figures and graphical abstracts from Cell, Nature, Science, and related journals, with layout references and color palette extraction.
 
 ## Plugin market
 
