@@ -66,6 +66,7 @@
 
 ## Smart tools
 
+- [Codex Radar](https://codexradar.com/en/#overview): A community dashboard for comparing model benchmarks and response speeds and tracking Codex quota resets.
 - [Remove-NanoBanana-watermark](https://geminiwatermarkremover.io/): A web tool for removing visible watermarks from Gemini-generated images.
 - [Claude-skill-model-fingerprint](https://github.com/rt22766/claude-skill-model-fingerprint): A diagnostic skill that probes model behavior for signs of API relays, prompt injection, or wrapping; its findings are heuristic.
 - [Mini-SWE-Agent](https://github.com/SWE-agent/mini-swe-agent): A minimal coding agent for resolving GitHub issues and assisting with command-line development tasks.
