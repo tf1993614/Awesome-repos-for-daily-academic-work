@@ -54,6 +54,7 @@
 
 - [Awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing#skills-%E6%80%BB%E8%A7%88): Resources and skills for improving AI research writing and manuscript polishing.
 - [humanizer](https://github.com/blader/humanizer): An agent skill for removing common signs of AI-generated writing and making prose sound more natural.
+- [Academic Humanizer](https://github.com/AIScientists-Dev/academic-humanizer): An editing skill for papers and grant proposals that improves clarity while preserving the author's voice, claims, numbers, and citations.
 
 ## Reading
 
